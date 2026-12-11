@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – iCraftPDF</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --emerald: #047857;
+      --emerald-soft: #ecfdf5;
+      --purple: #7c3aed;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #047857, #065f46, #064e3b);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 28px 24px;
+      margin-bottom: 22px;
+      box-shadow: 0 10px 28px rgba(4, 120, 87, 0.18);
+    }
+    .brand {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .updated {
+      margin: 0 0 14px;
+      font-size: 13px;
+      opacity: 0.85;
+    }
+    .hero p.summary {
+      margin: 0;
+      font-size: 15px;
+      opacity: 0.95;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      font-weight: 700;
+      font-size: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 17px;
+      color: var(--text);
+    }
+    .card p, .card li {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .card ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    .card li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--emerald);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="brand">iCraftPDF • com.aistudio.icraftpdf.xkpzqm</div>
+      <h1>iCraftPDF Privacy Policy</h1>
+      <p class="updated">Last Updated: December 2026</p>
+      <p class="summary">
+        iCraftPDF is engineered with a privacy-first, offline-by-default architecture. Your PDFs,
+        scanned pages, and OCR text stay on your device unless you explicitly choose to upload or share them.
+      </p>
+    </section>
+
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">1</span>
+        <h2>100% On-Device Document Processing</h2>
+      </div>
+      <p>
+        All PDF operations—including merging, splitting, compressing, rotating, cropping, watermarking,
+        e-signing, stamping, encrypting, decrypting, Office/image conversion, document scanning, and
+        Google ML Kit offline OCR—run entirely locally on your Android device. iCraftPDF does not upload,
+        inspect, or transmit your documents, photos, or extracted text to our servers.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">2</span>
+        <h2>Optional Google Sign-In &amp; Account Sync</h2>
+      </div>
+      <p>
+        Signing in with Google is completely optional; all core offline PDF tools work without an account.
+        If you choose to sign in, we collect and store only your basic Google account profile
+        (Firebase User ID, display name, email address, and profile photo URL) along with your iCraftPDF
+        plan status and subscription activity in Firebase Firestore solely to provide account functionality
+        and protect your plan across reinstalls and devices. All data is encrypted in transit via HTTPS/TLS.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">3</span>
+        <h2>Optional Cloud Storage Connections (Google Drive &amp; Dropbox)</h2>
+      </div>
+      <p>
+        If you choose to connect Google Drive or Dropbox, authentication is performed securely via OAuth 2.0
+        directly with those providers. For Google Drive, iCraftPDF requests only the limited
+        <code>drive.file</code> permission to upload or access files you explicitly choose—we never read, list,
+        or modify your other Google Drive files. iCraftPDF's use of information received from Google APIs
+        adheres to the Google API Services User Data Policy, including the Limited Use requirements.
+        Access tokens are stored locally on your device and cleared immediately when you disconnect.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">4</span>
+        <h2>Device Permissions We Request</h2>
+      </div>
+      <ul>
+        <li><strong>Camera:</strong> Requested only when you use the Document Scanner to capture pages.</li>
+        <li><strong>Notifications:</strong> Requested only to deliver PDF completion alerts, scheduled document reminders, and optional cache alerts.</li>
+        <li><strong>Photo &amp; Document Selection:</strong> Uses Android's zero-permission Photo Picker and system Document Picker so iCraftPDF never requests broad storage permissions.</li>
+      </ul>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">5</span>
+        <h2>Local Vault, Trash &amp; Cache Control</h2>
+      </div>
+      <p>
+        Processed documents are saved inside the app's private offline vault on your Android device.
+        Deleted files move to Trash until you permanently delete them or empty Trash. You can clear
+        temporary imports and camera captures anytime from <strong>Settings › Clear Temporary Cache</strong>.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">6</span>
+        <h2>Data Security, Retention &amp; No Third-Party Sharing</h2>
+      </div>
+      <p>
+        Cloud account records in Firebase Firestore are strictly isolated per authenticated user through
+        zero-trust security rules. No other user can read, list, or modify your records. iCraftPDF contains
+        no third-party advertising SDKs, does not use the Advertising ID, and never sells, rents, or shares
+        your personal information with third parties. Account records are retained only while your account
+        remains active.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">7</span>
+        <h2>Account &amp; Data Deletion</h2>
+      </div>
+      <p>You have full control over your account and cloud data:</p>
+      <ul>
+        <li><strong>Option 1 (Instant In-App Deletion):</strong> Open <strong>iCraftPDF › Settings › Google Account › Delete Account › Delete Permanently</strong>. This immediately and permanently removes your Firebase Authentication account, cloud profile (User ID, name, email, photo URL), and subscription history.</li>
+        <li><strong>Option 2 (Web / Email Request if Uninstalled):</strong> Send an email from your registered Google address to <a href="mailto:santoshkumar.khalse@gmail.com?subject=Delete%20iCraftPDF%20Account">santoshkumar.khalse@gmail.com</a> with the subject <em>"Delete iCraftPDF Account"</em>. Verified requests are permanently completed within 7 business days.</li>
+        <li><strong>Local Files:</strong> Deleting your cloud account does not delete offline PDFs saved on your device; you can remove local files anytime inside the app or by uninstalling iCraftPDF.</li>
+      </ul>
+      <p style="margin-top:10px;">
+        Dedicated deletion page: <a href="./delete-account.html">Account Deletion Instructions</a>
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">8</span>
+        <h2>Children's Privacy</h2>
+      </div>
+      <p>
+        iCraftPDF is not directed to children under the age of 13, and we do not knowingly collect
+        personal information from children under 13. If you believe a child has provided personal
+        information via Google Sign-In, please contact us at
+        <a href="mailto:santoshkumar.khalse@gmail.com">santoshkumar.khalse@gmail.com</a>
+        and we will promptly delete the data.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">9</span>
+        <h2>Policy Updates &amp; Contact</h2>
+      </div>
+      <p>
+        We may update this Privacy Policy as new features are introduced. Material changes will be
+        reflected by updating the Last Updated date at the top of this policy. For privacy questions,
+        data requests, or account support regarding <strong>iCraftPDF</strong>
+        (<code>com.aistudio.icraftpdf.xkpzqm</code>), contact the developer at
+        <a href="mailto:santoshkumar.khalse@gmail.com">santoshkumar.khalse@gmail.com</a>.
+      </p>
+    </article>
+
+    <footer>
+      © 2026 iCraftPDF • Offline PDF Toolkit • <a href="./delete-account.html">Account Deletion</a>
+    </footer>
+  </main>
+</body>
+</html>
