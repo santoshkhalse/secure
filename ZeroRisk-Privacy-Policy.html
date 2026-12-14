@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for ZeroRisk: Crypto Paper Trading (ZeroRisk Trade) by SSK Digital Labs." />
+  <title>Privacy Policy — ZeroRisk Trade</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-alt: #162033;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #fcc529;
+      --border: #334155;
+      --danger-bg: rgba(239, 68, 68, 0.12);
+      --danger-border: rgba(239, 68, 68, 0.42);
+      --info-bg: rgba(252, 197, 41, 0.1);
+      --info-border: rgba(252, 197, 41, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--info-bg);
+      border: 1px solid var(--info-border);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 14px;
+      margin: 0 0 12px;
+    }
+    h2 {
+      margin: 30px 0 12px;
+      font-size: 19px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 16px;
+    }
+    li {
+      margin-bottom: 9px;
+    }
+    strong {
+      color: var(--text);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    code {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: var(--text);
+    }
+    .callout {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      border-radius: 12px;
+      padding: 15px 18px;
+      margin: 18px 0;
+    }
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+    footer {
+      margin-top: 44px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div class="badge">18+ Educational Virtual Trading Simulator</div>
+      <h1>Privacy Policy for ZeroRisk Trade</h1>
+      <p class="meta">App Name: ZeroRisk: Crypto Paper Trading &bull; Developer: SSK Digital Labs &bull; Last Updated: December 2026</p>
+      <p>
+        SSK Digital Labs (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) operates the
+        <strong>ZeroRisk: Crypto Paper Trading</strong> (ZeroRisk Trade) Android application (the &ldquo;App&rdquo;).
+        This Privacy Policy describes what information is processed when you use the App, how it is used,
+        the third-party services involved, and the privacy controls available to you.
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Educational &amp; Virtual Simulation Scope</h2>
+      <p>
+        ZeroRisk Trade is strictly an educational cryptocurrency paper-trading simulator designed for 1x Spot
+        and Isolated-Margin practice. We do <strong>NOT</strong> collect, process, or store real financial
+        credentials, cryptocurrency private keys, wallet seed phrases, bank accounts, or fiat payment details.
+        All balances (including starting $500.00 Virtual USDT, daily refills, milestone bonuses, and optional
+        Pro virtual welcome top-ups) are simulated practice tokens with <strong>zero monetary or real-world value</strong>
+        and can never be withdrawn or exchanged for real money.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Information We Collect &amp; How It Is Used</h2>
+      <p>
+        You may explore live cryptocurrency prices and charts in Guest Mode without signing in. When you sign
+        in or use connected features, we process the following data:
+      </p>
+      <ul>
+        <li>
+          <strong>Google Account Profile (Firebase Authentication):</strong> When you choose to sign in with
+          Google via Android Credential Manager and Firebase Authentication, we collect your Google Email
+          Address, Display Name, Profile Photo URL, and Firebase User ID (UID). This is used strictly to
+          authenticate your account, sync your virtual portfolio across devices, and display your trader alias
+          on the Weekly ROI Leaderboard.
+        </li>
+        <li>
+          <strong>Simulated Trading &amp; Portfolio Data (Room &amp; Cloud Firestore):</strong> Your virtual
+          USDT balance, 1x Spot holdings, Isolated Leverage positions, pending limit orders, closed trade
+          history, wallet transaction logs, price alerts, manual copy-sim signals, starred favorites, display
+          currency preference, and Weekly ROI stats are stored locally in Android Room and synced to Google
+          Cloud Firestore when signed in.
+        </li>
+        <li>
+          <strong>Subscription &amp; Billing Verification (Google Play Billing):</strong> Optional
+          <strong>ZeroRisk Pro</strong> subscriptions (Monthly or Yearly, with live localized pricing fetched
+          dynamically from Google Play) are billed exclusively through Google Play Billing. We never see or
+          store your card, bank, or UPI details. We pass a one-way SHA-256 obfuscated account hash to Google
+          Play and store a one-way SHA-256 hash of your purchase token in Cloud Firestore (<code>pro_grants</code>)
+          solely to verify Pro access and prevent duplicate one-time $10,000.00 virtual welcome top-ups.
+        </li>
+        <li>
+          <strong>Advertising &amp; Consent Data — Free Tier Only (Google AdMob &amp; UMP):</strong> In the
+          Free tier, Google AdMob serves Banner, Interstitial, and optional Rewarded Ads (used for Daily Free
+          Money virtual refills). Subject to your consent preference collected via Google User Messaging
+          Platform (UMP), AdMob may process device identifiers (such as the Android Advertising ID),
+          approximate region, crash/performance diagnostics, and ad interaction metrics. Android Privacy
+          Sandbox AdServices permissions (<code>ACCESS_ADSERVICES_ATTRIBUTION</code>,
+          <code>ACCESS_ADSERVICES_AD_ID</code>, and <code>ACCESS_ADSERVICES_TOPICS</code>) are explicitly
+          disabled and removed in the App manifest. Paid ZeroRisk Pro subscribers and active 24-hour Free Pro
+          Preview users receive a 100% ad-free experience.
+        </li>
+        <li>
+          <strong>App Security &amp; Abuse Prevention (Firebase App Check):</strong> Firebase App Check using
+          Google Play Integrity verifies that cloud sync, leaderboard updates, and reward requests come from
+          an authentic, untampered installation of ZeroRisk Trade.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. On-Device Permissions, Local-Only Features &amp; Data We Do NOT Collect</h2>
+      <p>Several features operate strictly on your device without sending personal data to our servers:</p>
+      <ul>
+        <li>
+          <strong>Biometric App Lock (Optional):</strong> Uses Android&rsquo;s native system
+          <code>BiometricPrompt</code> locally on your device. Your fingerprint or face data is handled
+          exclusively by the Android OS and is never accessed, stored, or transmitted by ZeroRisk Trade.
+        </li>
+        <li>
+          <strong>Local Notifications (Optional):</strong> On Android 13+, granting the optional
+          <code>POST_NOTIFICATIONS</code> permission enables local alerts you toggle on (Take-Profit,
+          Stop-Loss, Liquidation executions, Price Alerts, and Strategy Mirror fills).
+        </li>
+        <li>
+          <strong>Display Currency Auto-Detection (No Location Permission):</strong> On first launch, the App
+          checks your device&rsquo;s local SIM/network ISO country code or system locale solely to pick an
+          initial informational display currency (50 supported currencies; all trades settle in Virtual USDT).
+          ZeroRisk Trade does <strong>not</strong> request GPS or location permissions.
+        </li>
+        <li>
+          <strong>Local Preferences, Offline Cache &amp; Zero-Permission Sharing:</strong> Dark/Light theme,
+          Beginner Safety Shield, walkthrough state, display currency, and cached market prices are stored
+          locally in Android DataStore and Room with <code>android:allowBackup="false"</code>. Sharing P&amp;L
+          cards or exporting Pro CSV trade logs uses Android&rsquo;s zero-permission system share sheet via
+          <code>FileProvider</code>.
+        </li>
+        <li>
+          <strong>Data We Do NOT Collect:</strong> ZeroRisk Trade never requests or accesses GPS/precise or
+          coarse location, contacts, SMS, call logs, camera, microphone, photos/media gallery, broad external
+          storage, banking credentials, or cryptocurrency private keys.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Third-Party Services &amp; Data Sharing</h2>
+      <p>
+        We do not sell your personal information. The App integrates only the following trusted third-party
+        services required to operate:
+      </p>
+      <ul>
+        <li><strong>Google Play Services &amp; Google Play Billing:</strong> App distribution, updates, and optional ZeroRisk Pro subscription billing.</li>
+        <li><strong>Firebase Authentication, Cloud Firestore &amp; App Check (Google Cloud):</strong> Google Sign-In, encrypted cross-device portfolio sync, Weekly ROI Leaderboard, and Play Integrity protection.</li>
+        <li><strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> Ad delivery and GDPR/privacy consent management for Free-tier users.</li>
+        <li><strong>Public Cryptocurrency Market Data APIs (Binance Vision, Kraken, Coinbase, OKX):</strong> Read-only public market price ticks and candlestick charts; no personal user data is sent to these exchanges.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Your Privacy Controls, Data Retention &amp; Account Deletion</h2>
+      <p>You can manage your privacy preferences or permanently delete your data at any time:</p>
+      <ul>
+        <li>
+          <strong>Ad Privacy Choices:</strong> Where applicable (such as the EEA, UK, and Switzerland), you
+          can update or withdraw ad consent choices anytime inside the App via
+          <em>User Menu &gt; Privacy &amp; Compliance &gt; Ad Privacy Choices</em>, or reset/limit your
+          Android Advertising ID in Android Settings.
+        </li>
+        <li>
+          <strong>In-App Trading Data Wipe:</strong> Signed-in users can permanently erase all Cloud
+          Firestore portfolio data (profile snapshot, spot holdings, futures positions, limit orders, price
+          alerts, trade history, wallet transactions, Weekly Leaderboard entries, and copy signals) plus all
+          local device data anytime via <em>User Menu &gt; Danger Zone &gt; Reset Paper Trading Data</em>
+          (this also signs you out).
+        </li>
+        <li>
+          <strong>Full Account &amp; Authentication Deletion:</strong> To permanently delete both all Cloud
+          Firestore records and your Firebase Authentication account record, use our self-service
+          <a href="https://zerorisktrade.web.app/delete-account.html" target="_blank" rel="noopener noreferrer">Account Deletion Portal</a>,
+          or email <a href="mailto:sskdigitallabs@gmail.com">sskdigitallabs@gmail.com</a> from your registered
+          Google email address with the subject <em>&ldquo;Account Deletion Request&rdquo;</em>.
+        </li>
+        <li>
+          <strong>Data Retention &amp; Security:</strong> All network communication is encrypted in transit
+          (HTTPS/TLS). Your simulated portfolio data is retained only while your account remains active or
+          until you delete it via the in-app reset tool, the Account Deletion Portal, or email request.
+        </li>
+      </ul>
+
+      <div class="callout">
+        <strong>Important Notice About Google Play Subscriptions:</strong> Resetting your trading data,
+        deleting your account, or uninstalling ZeroRisk Trade does <strong>NOT</strong> automatically cancel
+        an active Google Play subscription. To stop future renewals, you must cancel directly in
+        <strong>Google Play Store &gt; Payments &amp; subscriptions &gt; Subscriptions</strong>.
+      </div>
+    </section>
+
+    <section>
+      <h2>6. Children&rsquo;s Privacy (18+ Adults Only)</h2>
+      <div class="summary-box">
+        ZeroRisk Trade is intended exclusively for adults aged <strong>18 years or older</strong>. We do not
+        target or knowingly collect personal information from children or anyone under 18. If you believe a
+        minor has submitted personal data through the App, please contact us immediately at
+        <a href="mailto:sskdigitallabs@gmail.com">sskdigitallabs@gmail.com</a> so we can promptly remove it.
+      </div>
+    </section>
+
+    <section>
+      <h2>7. Updates to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect changes in App functionality, legal
+        requirements, or Google Play policies. Any updates will be posted on this page with an updated
+        &ldquo;Last Updated&rdquo; date.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have any questions, privacy requests, or need assistance deleting your data, please contact
+        <strong>SSK Digital Labs</strong> at:
+      </p>
+      <p>
+        <strong>Email:</strong> <a href="mailto:sskdigitallabs@gmail.com">sskdigitallabs@gmail.com</a><br />
+        <strong>Developer:</strong> SSK Digital Labs<br />
+        <strong>App:</strong> ZeroRisk: Crypto Paper Trading (ZeroRisk Trade)
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 SSK Digital Labs. All rights reserved. ZeroRisk Trade is an 18+ educational crypto paper-trading simulator with zero real money or cash value.
+    </footer>
+  </main>
+</body>
+</html>
