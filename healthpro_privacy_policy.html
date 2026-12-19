@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - HealthPRO: Pill & Vitals Log</title>
+    <style>
+        :root {
+            --primary-emerald: #108B5F;
+            --brand-coral: #F76B6E;
+            --slate-dark: #0F172A;
+            --slate-muted: #475569;
+            --bg-slate: #F8FAFC;
+            --card-bg: #FFFFFF;
+            --border-slate: #CBD5E1;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-slate);
+            color: var(--slate-dark);
+            line-height: 1.6;
+            padding: 24px 16px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--border-slate);
+            border-radius: 20px;
+            padding: 32px 24px;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 28px;
+            border-bottom: 2px solid var(--primary-emerald);
+            padding-bottom: 20px;
+        }
+        .logo-text {
+            font-size: 28px;
+            font-weight: 800;
+        }
+        .logo-text span.health { color: var(--primary-emerald); }
+        .logo-text span.pro { color: var(--brand-coral); }
+        h1 {
+            font-size: 22px;
+            color: var(--slate-dark);
+            margin-top: 8px;
+            font-weight: 700;
+        }
+        .update-date {
+            font-size: 13px;
+            color: var(--slate-muted);
+            margin-top: 4px;
+        }
+        h2 {
+            font-size: 16px;
+            color: var(--primary-emerald);
+            margin-top: 24px;
+            margin-bottom: 8px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        p, ul {
+            font-size: 14.5px;
+            color: var(--slate-muted);
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .highlight-box {
+            background-color: #ECFDF5;
+            border-left: 4px solid var(--primary-emerald);
+            padding: 14px 16px;
+            border-radius: 8px;
+            margin: 16px 0;
+            color: var(--slate-dark);
+            font-size: 14px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border-slate);
+            font-size: 12.5px;
+            color: var(--slate-muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-text"><span class="health">Health</span><span class="pro">PRO</span></div>
+            <h1>Privacy Policy</h1>
+            <div class="update-date">Last updated: December 18, 2026</div>
+        </div>
+
+        <p>Welcome to <strong>HealthPRO: Pill & Vitals Log</strong> ("we", "our", or "us"). We are deeply committed to protecting your personal health data and ensuring your privacy. This Privacy Policy outlines how our Android application handles your information.</p>
+
+        <h2>1. Data We Collect & Local-First Storage</h2>
+        <p>HealthPRO is designed with a <strong>privacy-first, local-first</strong> architecture:</p>
+        <ul>
+            <li><strong>Health & Vitals Records:</strong> Blood pressure, blood glucose, heart rate/pulse, temperature, weight, and daily wellness logs entered by you are stored securely in your device's local encrypted Room database.</li>
+            <li><strong>Medication & Adherence Logs:</strong> Medication schedules, dosages, and stock counts remain on your device.</li>
+            <li><strong>Medical Vault:</strong> Scanned prescriptions and lab report photos are saved locally within your private app storage directory.</li>
+        </ul>
+
+        <div class="highlight-box">
+            <strong>Zero Third-Party Tracking:</strong> We do not sell, rent, or monetize your personal health data. All clinical analytics and trend calculations occur locally on your device.
+        </div>
+
+        <h2>2. Optional Cloud Backups (Google Drive & Dropbox)</h2>
+        <p>If you choose to enable cloud backups or synchronization:</p>
+        <ul>
+            <li><strong>Google Drive AppData:</strong> Backups are saved inside a private, hidden app data sandbox on your Google Drive (`appDataFolder`) accessible only by HealthPRO.</li>
+            <li><strong>Dropbox App Folder:</strong> Backups are stored in an isolated app sandbox folder (`Apps/HealthPRO`).</li>
+            <li><strong>Client-Side Encryption:</strong> All backups are encrypted locally on your device using robust cryptographic keys before uploading. We never have access to your encryption keys or raw health records on cloud servers.</li>
+        </ul>
+
+        <h2>3. Camera & Sensor Permissions</h2>
+        <p>Our app requests minimal permissions strictly required for core features:</p>
+        <ul>
+            <li><strong>Camera:</strong> Used exclusively for PPG heart rate scanning and scanning prescription/lab report documents.</li>
+            <li><strong>Activity Recognition:</strong> Used to count daily steps locally via device hardware step sensors.</li>
+            <li><strong>Notifications:</strong> Used to deliver precise medication reminder alarms and caregiver alerts.</li>
+        </ul>
+
+        <h2>4. Data Deletion & User Control</h2>
+        <p>You have absolute control over your data:</p>
+        <ul>
+            <li>You can delete individual records, medications, or family profiles anytime inside the app.</li>
+            <li>Using the <strong>"Delete All Local & Cloud Data"</strong> option in Settings instantly and permanently wipes all local records and deletes your encrypted backups from Google Drive and Dropbox.</li>
+        </ul>
+
+        <h2>5. Contact Us</h2>
+        <p>If you have any questions or concerns regarding this Privacy Policy, please reach out to us at:</p>
+        <p><strong>Email:</strong> santoshkumar.khalse@gmail.com</p>
+
+        <div class="footer">
+            &copy; 2026 HealthPRO. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
