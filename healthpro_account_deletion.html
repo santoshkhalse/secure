@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Deletion - HealthPRO: Pill & Vitals Log</title>
+    <style>
+        :root {
+            --primary-emerald: #108B5F;
+            --brand-coral: #F76B6E;
+            --slate-dark: #0F172A;
+            --slate-muted: #475569;
+            --bg-slate: #F8FAFC;
+            --card-bg: #FFFFFF;
+            --border-slate: #CBD5E1;
+            --danger-red: #DC2626;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-slate);
+            color: var(--slate-dark);
+            line-height: 1.6;
+            padding: 24px 16px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border: 1px solid var(--border-slate);
+            border-radius: 20px;
+            padding: 32px 24px;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 28px;
+            border-bottom: 2px solid var(--primary-emerald);
+            padding-bottom: 20px;
+        }
+        .logo-text {
+            font-size: 28px;
+            font-weight: 800;
+        }
+        .logo-text span.health { color: var(--primary-emerald); }
+        .logo-text span.pro { color: var(--brand-coral); }
+        h1 {
+            font-size: 22px;
+            color: var(--slate-dark);
+            margin-top: 8px;
+            font-weight: 700;
+        }
+        .update-date {
+            font-size: 13px;
+            color: var(--slate-muted);
+            margin-top: 4px;
+        }
+        h2 {
+            font-size: 16px;
+            color: var(--primary-emerald);
+            margin-top: 24px;
+            margin-bottom: 8px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        p, ul {
+            font-size: 14.5px;
+            color: var(--slate-muted);
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .warning-box {
+            background-color: #FEF2F2;
+            border-left: 4px solid var(--danger-red);
+            padding: 16px;
+            border-radius: 8px;
+            margin: 16px 0;
+            color: #991B1B;
+            font-size: 14px;
+        }
+        .step-card {
+            background-color: #F8FAFC;
+            border: 1px solid var(--border-slate);
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 12px;
+        }
+        .step-title {
+            font-weight: 700;
+            color: var(--slate-dark);
+            margin-bottom: 4px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border-slate);
+            font-size: 12.5px;
+            color: var(--slate-muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-text"><span class="health">Health</span><span class="pro">PRO</span></div>
+            <h1>Account & Data Deletion Instructions</h1>
+            <div class="update-date">HealthPRO: Pill & Vitals Log</div>
+        </div>
+
+        <p>At <strong>HealthPRO</strong>, we believe you should have complete ownership and control over your personal health records. Because HealthPRO operates primarily on a <strong>local-first</strong> architecture, your data resides securely on your personal device.</p>
+
+        <div class="warning-box">
+            <strong>Warning:</strong> Deleting your account, clearing app data, or using the in-app wipe tool will permanently erase all your family profiles, medication schedules, vital logs, and remove your encrypted backups from Google Drive and Dropbox. This action is irreversible.
+        </div>
+
+        <h2>Method 1: Direct Deletion Inside the App (Recommended)</h2>
+        <p>You can instantly delete all your local health records and cloud data directly from within the app in seconds:</p>
+
+        <div class="step-card">
+            <div class="step-title">Step 1: Open Settings / More Tab</div>
+            <p>Launch HealthPRO on your Android device and tap on the <strong>More</strong> tab in the bottom navigation bar.</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-title">Step 2: Tap "Delete All Local & Cloud Data"</div>
+            <p>Scroll down to the bottom of the Settings screen and tap the red <strong>Delete All Local & Cloud Data</strong> option.</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-title">Step 3: Confirm Deletion</div>
+            <p>Review the summary of data to be wiped, check the confirmation box acknowledging permanent erasure, and tap <strong>Delete Everything</strong>. This instantly clears your local database, signs you out of Google, and sends a removal request to delete your encrypted backups from Google Drive AppData and Dropbox.</p>
+        </div>
+
+        <h2>Method 2: Request Deletion via Email</h2>
+        <p>If you have uninstalled the app and wish for us to purge any associated cloud sync tokens or backup records linked to your email:</p>
+        <ul>
+            <li>Send an email to: <strong>santoshkumar.khalse@gmail.com</strong></li>
+            <li>Subject line: <strong>Account & Data Deletion Request - HealthPRO</strong></li>
+            <li>Include your registered account email address. We will process and confirm complete data removal within 48 hours.</li>
+        </ul>
+
+        <h2>Data Retention Policy</h2>
+        <p>Once deleted, all local Room database records, vault files, voice reminder recordings, and cloud backups are permanently purged and cannot be recovered by anyone.</p>
+
+        <div class="footer">
+            &copy; 2026 HealthPRO. All rights reserved.
+        </div>
+    </div>
+</body>
+</html>
