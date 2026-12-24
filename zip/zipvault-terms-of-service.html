@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms &amp; Conditions — ZipVault</title>
+  <meta name="description" content="Terms and Conditions for ZipVault (com.zipvault), an offline-first archive manager for Android.">
+  <style>
+    :root {
+      --bg: #F5F8FC;
+      --surface: #FFFFFF;
+      --surface-soft: #F0F4FA;
+      --border: #DCE4EF;
+      --primary: #0D5AC8;
+      --primary-container: #E6F0FC;
+      --text: #0F172A;
+      --muted: #475569;
+      --emerald: #0B8A4B;
+      --emerald-soft: #E6F6ED;
+      --error: #B3261E;
+      --error-soft: #FDECEA;
+      --radius-lg: 18px;
+      --radius-md: 16px;
+      --radius-pill: 999px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B111A;
+        --surface: #0F1622;
+        --surface-soft: #131C2B;
+        --border: #2B3A4E;
+        --primary: #90CAF9;
+        --primary-container: #0A3870;
+        --text: #F1F5F9;
+        --muted: #94A3B8;
+        --emerald: #6EE7B7;
+        --emerald-soft: #0E2B22;
+        --error: #F2B8B5;
+        --error-soft: #33191B;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background-color: var(--primary-container);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    nav a:hover {
+      background-color: var(--surface-soft);
+      color: var(--text);
+    }
+
+    nav a.active {
+      background-color: var(--primary-container);
+      color: var(--primary);
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .page-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .pkg-badge {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--primary);
+      background-color: var(--primary-container);
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .intro-banner {
+      background-color: var(--primary-container);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .intro-icon {
+      color: var(--primary);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .intro-banner h2 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .intro-banner p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .section-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .section-icon {
+      color: var(--primary);
+      flex-shrink: 0;
+      display: inline-flex;
+    }
+
+    .section-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .section-card p {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .contact-card {
+      background-color: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .contact-card a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .contact-card a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 20px 36px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      text-align: center;
+    }
+
+    .version-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .version-pill svg {
+      color: var(--primary);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      font-size: 0.84rem;
+    }
+
+    .footer-links a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="zipvault-privacy-policy.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20 6h-8l-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-2 6h-2v2h2v2h-2v2h-2v-2h2v-2h-2v-2h2v-2h-2V8h2v2h2v2z"/>
+          </svg>
+        </span>
+        <span>ZipVault</span>
+      </a>
+      <nav aria-label="Legal pages">
+        <a href="zipvault-privacy-policy.html">Privacy Policy</a>
+        <a href="zipvault-terms-of-service.html" class="active">Terms &amp; Conditions</a>
+        <a href="zipvault-account-deletion.html">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title-row">
+      <h1>Terms &amp; Conditions</h1>
+      <span class="pkg-badge">com.zipvault</span>
+    </div>
+
+    <section class="intro-banner" aria-label="Terms Summary">
+      <span class="intro-icon" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M1 21h12v2H1zM5.245 8.07l2.83-2.827 14.14 14.142-2.828 2.828zM12.317 1l5.657 5.656-2.83 2.83-5.654-5.66zM3.825 9.485l5.657 5.657-2.828 2.828-5.657-5.657z"/>
+        </svg>
+      </span>
+      <div>
+        <h2>Terms of Use</h2>
+        <p>By using ZipVault, you agree to these terms covering archive management, encryption, cloud sync, Wi-Fi sharing, and subscriptions. Last updated: December 2026.</p>
+      </div>
+    </section>
+
+    <article class="section-card">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/>
+          </svg>
+        </span>
+        <h3>1. Permitted Use</h3>
+      </div>
+      <p>ZipVault grants you a personal, non-transferable license to manage, compress, extract, inspect, and transfer files on supported Android devices. You are responsible for ensuring you have the right to access, store, and share any files processed through the app.</p>
+    </article>
+
+    <article class="section-card">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/>
+          </svg>
+        </span>
+        <h3>2. Passwords &amp; Encryption Responsibility</h3>
+      </div>
+      <p>When you encrypt ZIP, 7Z, TAR, or TAR.GZ files with a password, ZipVault cannot recover forgotten passwords. Please store important passwords safely (for example, inside the on-device Password Vault) or keep backups.</p>
+    </article>
+
+    <article class="section-card">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 6v3l4-4-4-4v3c-4.42 0-8 3.58-8 8 0 1.57.46 3.03 1.24 4.26L6.7 14.8c-.45-.83-.7-1.79-.7-2.8 0-3.31 2.69-6 6-6zm6.76 1.74L17.3 9.2c.44.84.7 1.79.7 2.8 0 3.31-2.69 6-6 6v-3l-4 4 4 4v-3c4.42 0 8-3.58 8-8 0-1.57-.46-3.03-1.24-4.26z"/>
+          </svg>
+        </span>
+        <h3>3. Subscriptions, Renewals &amp; Cancellations</h3>
+      </div>
+      <p>ZipVault Pro offers optional monthly and yearly subscriptions billed via Google Play. Exact pricing and local taxes are displayed directly by Google Play before purchase. Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current period in Google Play &rarr; Payments &amp; subscriptions. Deleting the app or clearing data does not cancel an active Google Play subscription.</p>
+    </article>
+
+    <article class="section-card">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+          </svg>
+        </span>
+        <h3>4. Third-Party Cloud Services &amp; Local Sharing</h3>
+      </div>
+      <p>Connections to Google Drive and Dropbox are governed by each provider's respective terms of service and storage quotas. When using Wi-Fi Share, ensure you only connect to and transfer files with trusted devices on your network.</p>
+    </article>
+
+    <article class="section-card">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/>
+          </svg>
+        </span>
+        <h3>5. Archive Safety &amp; Disclaimer</h3>
+      </div>
+      <p>ZipVault includes protections such as Zip Slip path checks, integrity verification, and delete confirmations. However, extracting untrusted archives or permanently deleting files from the Recycle Bin or device storage carries inherent risk. ZipVault is provided "as is" without warranties of uninterrupted operation.</p>
+    </article>
+
+    <article class="section-card">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M21 10.12h-6.78l2.74-2.82c-2.73-2.7-7.15-2.8-9.88-.1-2.73 2.71-2.73 7.08 0 9.79s7.15 2.71 9.88 0C18.32 15.65 19 14.08 19 12.1h2c0 1.98-.88 4.55-2.64 6.29-3.51 3.48-9.21 3.48-12.72 0-3.5-3.47-3.53-9.11-.02-12.58s9.14-3.47 12.65 0L21 3v7.12zM12.5 8v4.25l3.5 2.08-.72 1.21L11 13V8h1.5z"/>
+          </svg>
+        </span>
+        <h3>6. Changes to These Terms</h3>
+      </div>
+      <p>We may update these Terms &amp; Conditions as features evolve (such as supported archive formats or subscription offerings). Continued use of ZipVault after updates constitutes acceptance of the revised terms.</p>
+    </article>
+
+    <div class="contact-card">
+      <p>For subscription management or refunds, please visit <strong>Google Play Store &rarr; Account &rarr; Subscriptions</strong>. For general support or legal inquiries, contact <a href="mailto:santoshkumar.khalse@gmail.com">santoshkumar.khalse@gmail.com</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="version-pill">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20 6h-8l-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-2 6h-2v2h2v2h-2v2h-2v-2h2v-2h-2v-2h2v-2h-2V8h2v2h2v2z"/>
+      </svg>
+      <span>ZipVault v2.0 &middot; Offline Archive Manager</span>
+    </div>
+    <div class="footer-links">
+      <a href="zipvault-privacy-policy.html">Privacy Policy</a>
+      <a href="zipvault-terms-of-service.html">Terms &amp; Conditions</a>
+      <a href="zipvault-account-deletion.html">Account Deletion</a>
+    </div>
+  </footer>
+</body>
+</html>
