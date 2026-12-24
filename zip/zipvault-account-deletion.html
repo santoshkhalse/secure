@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account &amp; Data Deletion — ZipVault</title>
+  <meta name="description" content="How to permanently delete your ZipVault (com.zipvault) account and all associated app data.">
+  <style>
+    :root {
+      --bg: #F5F8FC;
+      --surface: #FFFFFF;
+      --surface-soft: #F0F4FA;
+      --border: #DCE4EF;
+      --primary: #0D5AC8;
+      --primary-container: #E6F0FC;
+      --text: #0F172A;
+      --muted: #475569;
+      --emerald: #0B8A4B;
+      --emerald-soft: #E6F6ED;
+      --error: #B3261E;
+      --error-soft: #FDECEA;
+      --amber: #8A5A00;
+      --amber-soft: #FFF4DB;
+      --radius-lg: 18px;
+      --radius-md: 16px;
+      --radius-pill: 999px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B111A;
+        --surface: #0F1622;
+        --surface-soft: #131C2B;
+        --border: #2B3A4E;
+        --primary: #90CAF9;
+        --primary-container: #0A3870;
+        --text: #F1F5F9;
+        --muted: #94A3B8;
+        --emerald: #6EE7B7;
+        --emerald-soft: #0E2B22;
+        --error: #F2B8B5;
+        --error-soft: #33191B;
+        --amber: #FFCA28;
+        --amber-soft: #2B2412;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background-color: var(--primary-container);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    nav a:hover {
+      background-color: var(--surface-soft);
+      color: var(--text);
+    }
+
+    nav a.active {
+      background-color: var(--primary-container);
+      color: var(--primary);
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .page-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .pkg-badge {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--primary);
+      background-color: var(--primary-container);
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+    }
+
+    .intro-banner {
+      background-color: var(--error-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .intro-icon {
+      color: var(--error);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .intro-banner h2 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--text);
+    }
+
+    .intro-banner p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .section-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .section-icon {
+      color: var(--primary);
+      flex-shrink: 0;
+      display: inline-flex;
+    }
+
+    .section-icon.danger {
+      color: var(--error);
+    }
+
+    .section-icon.warning {
+      color: var(--amber);
+    }
+
+    .section-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .section-card p {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .steps-list {
+      list-style: none;
+      counter-reset: step;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .steps-list li {
+      counter-increment: step;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .steps-list li::before {
+      content: counter(step);
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background-color: var(--primary-container);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .data-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .data-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      background-color: var(--surface-soft);
+      border-radius: 12px;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .data-list li span.desc {
+      color: var(--muted);
+      display: block;
+      font-size: 0.86rem;
+      margin-top: 2px;
+    }
+
+    .bullet-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--error);
+      flex-shrink: 0;
+      margin-top: 8px;
+    }
+
+    .bullet-dot.keep {
+      background-color: var(--emerald);
+    }
+
+    .warning-box {
+      background-color: var(--amber-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .warning-box h3 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .warning-box p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .cta-row {
+      margin-top: 14px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: #B3261E;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 11px 20px;
+      border-radius: var(--radius-pill);
+      transition: opacity 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+    }
+
+    .note-text {
+      margin-top: 10px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .note-text a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .note-text a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 20px 36px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      text-align: center;
+    }
+
+    .version-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .version-pill svg {
+      color: var(--primary);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      font-size: 0.84rem;
+    }
+
+    .footer-links a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="zipvault-privacy-policy.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20 6h-8l-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-2 6h-2v2h2v2h-2v2h-2v-2h2v-2h-2v-2h2v-2h-2V8h2v2h2v2z"/>
+          </svg>
+        </span>
+        <span>ZipVault</span>
+      </a>
+      <nav aria-label="Legal pages">
+        <a href="zipvault-privacy-policy.html">Privacy Policy</a>
+        <a href="zipvault-terms-of-service.html">Terms &amp; Conditions</a>
+        <a href="zipvault-account-deletion.html" class="active">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-title-row">
+      <h1>Account &amp; Data Deletion</h1>
+      <span class="pkg-badge">com.zipvault</span>
+    </div>
+
+    <section class="intro-banner" aria-label="Deletion Summary">
+      <span class="intro-icon" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zm2.46-7.12l1.41-1.41L12 12.59l2.12-2.12 1.41 1.41L13.41 14l2.12 2.12-1.41 1.41L12 15.41l-2.12 2.12-1.41-1.41L10.59 14l-2.13-2.12zM15.5 4l-1-1h-5l-1 1H5v2h14V4z"/>
+        </svg>
+      </span>
+      <div>
+        <h2>Delete account &amp; all data?</h2>
+        <p>Before deleting your account or app data, ZipVault always asks for explicit confirmation. You can permanently remove your synced account record, vault, trash, and app data directly inside ZipVault. Last updated: December 2026.</p>
+      </div>
+    </section>
+
+    <article class="section-card">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/>
+          </svg>
+        </span>
+        <h3>Option 1: Delete Directly Inside ZipVault (Recommended)</h3>
+      </div>
+      <ol class="steps-list">
+        <li>Open the <strong>ZipVault</strong> app on your Android device.</li>
+        <li>Open <strong>Settings</strong> and scroll down to the <strong>DANGER ZONE</strong> section.</li>
+        <li>Tap <strong>Delete Account &amp; Data</strong> (<em>"Permanently remove account record, vault, trash &amp; app data"</em>).</li>
+        <li>Review the confirmation screen titled <strong>"Delete account &amp; all data?"</strong> and tap <strong>Delete Account</strong> to confirm.</li>
+      </ol>
+      <p class="note-text">Note: If Firebase requires recent re-authentication to remove your Google sign-in account, ZipVault will delete all local data immediately and show a message: <em>"Local data deleted. Sign in again to remove your Google login from Firebase if needed."</em></p>
+    </article>
+
+    <article class="section-card">
+      <div class="section-head">
+        <span class="section-icon danger" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M15 16h4v2h-4zm0-8h7v2h-7zm0 4h6v2h-6zM3 18c0 1.1.9 2 2 2h6c1.1 0 2-.9 2-2V8H3v10zM14 5h-3l-1-1H6L5 5H2v2h12z"/>
+          </svg>
+        </span>
+        <h3>What Gets Permanently Deleted</h3>
+      </div>
+      <p>Confirming <strong>Settings &rarr; Delete Account &amp; Data</strong> permanently deletes or disconnects the following:</p>
+      <ul class="data-list">
+        <li>
+          <span class="bullet-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Synced Account &amp; Subscription Record</strong>
+            <span class="desc">Your private cloud record in Firebase Firestore (basic Google account identifier, optional name/email, subscription status, active plan ID, and SHA-256 hash of the Play purchase token).</span>
+          </div>
+        </li>
+        <li>
+          <span class="bullet-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Firebase Authentication Account &amp; Google Sign-In Session</strong>
+            <span class="desc">Attempts to permanently delete your Firebase sign-in account and signs you out of Google Credential Manager.</span>
+          </div>
+        </li>
+        <li>
+          <span class="bullet-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Connected Cloud Drive Sessions</strong>
+            <span class="desc">Signs out and disconnects Google Drive and Dropbox sessions and removes their encrypted on-device OAuth tokens.</span>
+          </div>
+        </li>
+        <li>
+          <span class="bullet-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Saved Password Vault Entries</strong>
+            <span class="desc">Clears all saved passwords encrypted on-device with Android KeyStore.</span>
+          </div>
+        </li>
+        <li>
+          <span class="bullet-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Recycle Bin (Trash) Items</strong>
+            <span class="desc">Removes all items stored inside the ZipVault Recycle Bin.</span>
+          </div>
+        </li>
+        <li>
+          <span class="bullet-dot" aria-hidden="true"></span>
+          <div>
+            <strong>Recent History, Cache &amp; Preferences</strong>
+            <span class="desc">Clears recent archive history, temporary preview and extraction cache files, and app preferences.</span>
+          </div>
+        </li>
+      </ul>
+    </article>
+
+    <article class="section-card">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+          </svg>
+        </span>
+        <h3>Data That Is Not Deleted by This Action</h3>
+      </div>
+      <ul class="data-list">
+        <li>
+          <span class="bullet-dot keep" aria-hidden="true"></span>
+          <div>
+            <strong>Files in Your Device Storage or Cloud Drives</strong>
+            <span class="desc">Because ZipVault processes archives locally on your device and never uploads your archive contents to developer servers, your personal files and files inside your Google Drive or Dropbox accounts remain untouched.</span>
+          </div>
+        </li>
+        <li>
+          <span class="bullet-dot keep" aria-hidden="true"></span>
+          <div>
+            <strong>Google Play Purchase &amp; Billing Records</strong>
+            <span class="desc">Payments are processed exclusively by Google Play Billing. ZipVault never collects card or banking details, and billing records remain managed by Google Play under Google's policies.</span>
+          </div>
+        </li>
+      </ul>
+    </article>
+
+    <section class="warning-box" aria-label="Subscription Cancellation Notice">
+      <span class="section-icon warning" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 5.99L19.53 19H4.47L12 5.99M12 2L1 21h22L12 2zm1 14h-2v2h2v-2zm0-6h-2v4h2v-4z"/>
+        </svg>
+      </span>
+      <div>
+        <h3>Active Google Play Subscriptions</h3>
+        <p>Active Google Play subscriptions must still be cancelled inside Play Store (<strong>Google Play Store &rarr; Payments &amp; subscriptions</strong>). Deleting your account, deleting the app, or clearing data does not cancel an active Google Play subscription.</p>
+      </div>
+    </section>
+
+    <article class="section-card">
+      <div class="section-head">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+          </svg>
+        </span>
+        <h3>Option 2: Request Account Deletion by Email</h3>
+      </div>
+      <p>If you have already uninstalled ZipVault or cannot access the app, you can request deletion of your synced ZipVault Firebase account and subscription record by emailing us from (or mentioning) the Google account email you used to sign in to ZipVault.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="mailto:santoshkumar.khalse@gmail.com?subject=ZipVault%20Account%20Deletion%20Request&amp;body=Hello%20ZipVault%20Support%2C%0A%0APlease%20delete%20my%20ZipVault%20(com.zipvault)%20account%20and%20synced%20subscription%20record.%0A%0AGoogle%20account%20email%20used%20in%20ZipVault%3A%20%0A%0AThank%20you.">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+          </svg>
+          <span>Request Account Deletion</span>
+        </a>
+      </div>
+      <p class="note-text">Email: <a href="mailto:santoshkumar.khalse@gmail.com">santoshkumar.khalse@gmail.com</a> &middot; Subject: <strong>ZipVault Account Deletion Request</strong>. Local app data stored only on your device is automatically removed when you uninstall the app.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="version-pill">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20 6h-8l-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-2 6h-2v2h2v2h-2v2h-2v-2h2v-2h-2v-2h2v-2h-2V8h2v2h2v2z"/>
+      </svg>
+      <span>ZipVault v2.0 &middot; Offline Archive Manager</span>
+    </div>
+    <div class="footer-links">
+      <a href="zipvault-privacy-policy.html">Privacy Policy</a>
+      <a href="zipvault-terms-of-service.html">Terms &amp; Conditions</a>
+      <a href="zipvault-account-deletion.html">Account Deletion</a>
+    </div>
+  </footer>
+</body>
+</html>
