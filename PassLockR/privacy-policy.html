@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Passlockr</title>
+  <meta name="description" content="Official Privacy Policy for Passlockr — 100% offline AES-256 encrypted password manager." />
+  <style>
+    :root {
+      --bg: #080d1a;
+      --surface: #0c1220;
+      --card: #161f30;
+      --card-elevated: #1f2a3f;
+      --border: #2b374b;
+      --border-subtle: #222e42;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --brand-blue: #1a56db;
+      --accent-blue: #3b82f6;
+      --brand-gold: #ffbd00;
+      --emerald: #10b981;
+      --emerald-bg: rgba(16, 185, 129, 0.14);
+      --emerald-border: rgba(16, 185, 129, 0.42);
+      --blue-bg: rgba(59, 130, 246, 0.14);
+      --blue-border: rgba(59, 130, 246, 0.42);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --card: #ffffff;
+      --card-elevated: #f8fafc;
+      --border: #e2e8f0;
+      --border-subtle: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --emerald-bg: rgba(16, 185, 129, 0.12);
+      --emerald-border: rgba(16, 185, 129, 0.35);
+      --blue-bg: rgba(26, 86, 219, 0.10);
+      --blue-border: rgba(26, 86, 219, 0.30);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border-subtle);
+      backdrop-filter: blur(12px);
+    }
+
+    .topbar-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(145deg, #1a56db, #1e3a8a);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(26, 86, 219, 0.35);
+      flex-shrink: 0;
+    }
+
+    .nav-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      transition: all 0.15s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--text);
+      background: var(--card-elevated);
+    }
+
+    .nav-link.active {
+      color: var(--emerald);
+      background: var(--emerald-bg);
+      border-color: var(--emerald-border);
+    }
+
+    .theme-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .theme-btn:hover {
+      border-color: var(--accent-blue);
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), var(--card) 55%, rgba(26, 86, 219, 0.10));
+      border: 1px solid var(--emerald-border);
+      border-radius: 22px;
+      padding: 28px 26px;
+      margin-bottom: 24px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--emerald);
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      margin-bottom: 14px;
+    }
+
+    .pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 3.5vw, 2.2rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-sub {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    .meta-row {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .sections {
+      display: grid;
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .section-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald);
+      font-size: 0.88rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .trust-strip {
+      margin-top: 24px;
+      background: var(--card);
+      border: 1px solid var(--blue-border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .trust-strip p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .trust-strip strong {
+      color: var(--text);
+    }
+
+    .cta-link {
+      text-decoration: none;
+      background: var(--brand-blue);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 12px;
+      white-space: nowrap;
+    }
+
+    .cta-link:hover {
+      background: var(--accent-blue);
+    }
+
+    footer {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 20px 20px 44px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--accent-blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L4 5.5V11.8C4 16.9 7.4 21.5 12 23C16.6 21.5 20 16.9 20 11.8V5.5L12 2Z" fill="#1A56DB" stroke="#FFBD00" stroke-width="1.8"/>
+            <path d="M12 7.5L13.1 10.6L16.2 11.7L13.1 12.8L12 15.9L10.9 12.8L7.8 11.7L10.9 10.6L12 7.5Z" fill="#FFBD00"/>
+          </svg>
+        </span>
+        <span>Passlockr</span>
+      </a>
+      <nav class="nav-actions" aria-label="Legal pages">
+        <a class="nav-link active" href="privacy-policy.html">Privacy Policy</a>
+        <a class="nav-link" href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle light or dark theme">Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="pill"><span class="pill-dot"></span>100% Local Encrypted Storage</div>
+      <h1>Privacy Policy</h1>
+      <p class="hero-sub">How Passlockr protects your passwords, bank cards, 2FA secrets, notes, and private attachments with zero developer cloud servers.</p>
+      <div class="meta-row">
+        <span><strong>App:</strong> Passlockr (Password Manager)</span>
+        <span><strong>Architecture:</strong> Offline-First • Zero Ads &amp; Tracking</span>
+        <span><strong>Last Updated:</strong> December 28, 2026</span>
+      </div>
+    </section>
+
+    <section class="sections">
+      <article class="card">
+        <div class="card-header">
+          <span class="section-num">1</span>
+          <h2>100% Offline Vault Data</h2>
+        </div>
+        <p>Passlockr stores your vault completely offline with zero <code>INTERNET</code> or <code>ACCESS_NETWORK_STATE</code> permissions in the app manifest. Your passwords, cards, notes, 2FA secrets, and attachments never leave your Android device.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="section-num">2</span>
+          <h2>Zero Ads, Analytics &amp; Tracking</h2>
+        </div>
+        <p>We do not collect, transmit, or sell personal data, usage telemetry, crash logs, or device identifiers. No advertising or analytics SDKs are bundled. Optional Pro subscriptions are processed directly by the Google Play Store.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="section-num">3</span>
+          <h2>Local Encryption &amp; Keystore</h2>
+        </div>
+        <p>All vault entries are stored inside SQLCipher AES-256 encrypted databases protected by Android Hardware Keystore keys and PBKDF2WithHmacSHA256 key derivation.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="section-num">4</span>
+          <h2>Camera Permission (Optional)</h2>
+        </div>
+        <p>If you explicitly enable Intruder Selfie after accepting the in-app disclosure, the front camera is used strictly in the foreground on the lock screen after 3 failed PIN attempts. Photos stay AES-256 encrypted locally.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="section-num">5</span>
+          <h2>User-Controlled Backups (SAF)</h2>
+        </div>
+        <p>Encrypted <code>.vault</code> backups and CSV/JSON exports use Android's official Storage Access Framework so only files you manually pick are read or written.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <span class="section-num">6</span>
+          <h2>Official Autofill Service Only</h2>
+        </div>
+        <p>Autofill works exclusively via Android's official <code>AutofillService</code> API and never uses <code>AccessibilityService</code> or screen-scraping permissions.</p>
+      </article>
+    </section>
+
+    <div class="trust-strip">
+      <p><strong>Also read:</strong> Review your responsibilities, offline recovery rules, and Google Play subscription terms.</p>
+      <a class="cta-link" href="terms-and-conditions.html">Terms &amp; Conditions →</a>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 Passlockr. 100% Local Encrypted Storage — No Developer Cloud Servers.</span>
+    <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById("themeToggle");
+      const root = document.documentElement;
+      const saved = localStorage.getItem("passlockr_legal_theme");
+      const initial = saved === "light" ? "light" : "dark";
+      root.setAttribute("data-theme", initial);
+      btn.textContent = initial === "dark" ? "Light" : "Dark";
+      btn.addEventListener("click", function () {
+        const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        localStorage.setItem("passlockr_legal_theme", next);
+        btn.textContent = next === "dark" ? "Light" : "Dark";
+      });
+    })();
+  </script>
+</body>
+</html>
