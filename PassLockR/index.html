@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passlockr — Legal Center</title>
+  <meta name="description" content="Passlockr Privacy Policy and Terms &amp; Conditions." />
+  <style>
+    :root {
+      --bg: #080d1a;
+      --card: #161f30;
+      --border: #2b374b;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --brand-blue: #1a56db;
+      --accent-blue: #3b82f6;
+      --brand-gold: #ffbd00;
+      --emerald: #10b981;
+      --emerald-border: rgba(16, 185, 129, 0.45);
+      --blue-border: rgba(59, 130, 246, 0.45);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --text-muted: #475569;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, rgba(26, 86, 219, 0.16), var(--bg) 52%);
+      color: var(--text);
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 680px;
+      text-align: center;
+    }
+
+    .logo {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 18px;
+      border-radius: 20px;
+      background: linear-gradient(145deg, #1a56db, #1e3a8a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 12px 32px rgba(26, 86, 219, 0.35);
+      border: 1.5px solid rgba(255, 189, 0, 0.65);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.8rem, 4vw, 2.3rem);
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 auto 28px;
+      max-width: 520px;
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      line-height: 1.6;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      text-align: left;
+    }
+
+    .tile {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .tile:hover {
+      transform: translateY(-2px);
+    }
+
+    .tile.privacy:hover {
+      border-color: var(--emerald-border);
+    }
+
+    .tile.terms:hover {
+      border-color: var(--blue-border);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .tile.privacy .badge {
+      color: var(--emerald);
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid var(--emerald-border);
+    }
+
+    .tile.terms .badge {
+      color: var(--accent-blue);
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid var(--blue-border);
+    }
+
+    .tile h2 {
+      margin: 0 0 6px;
+      font-size: 1.15rem;
+    }
+
+    .tile p {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+
+    .toggle {
+      margin-top: 24px;
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text-muted);
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .toggle:hover {
+      color: var(--text);
+      border-color: var(--accent-blue);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo" aria-hidden="true">
+      <svg width="38" height="38" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2L4 5.5V11.8C4 16.9 7.4 21.5 12 23C16.6 21.5 20 16.9 20 11.8V5.5L12 2Z" fill="#1A56DB" stroke="#FFBD00" stroke-width="1.8"/>
+        <path d="M12 7.5L13.1 10.6L16.2 11.7L13.1 12.8L12 15.9L10.9 12.8L7.8 11.7L10.9 10.6L12 7.5Z" fill="#FFBD00"/>
+      </svg>
+    </div>
+    <h1>Passlockr Legal Center</h1>
+    <p class="subtitle">100% Local Encrypted Storage — No Developer Cloud Servers. Review our official policies below.</p>
+
+    <div class="grid">
+      <a class="tile privacy" href="privacy-policy.html">
+        <span class="badge">Zero Tracking</span>
+        <h2>Privacy Policy</h2>
+        <p>Offline AES-256 architecture, zero ads, optional camera disclosure, SAF backups, and Autofill API rules.</p>
+      </a>
+      <a class="tile terms" href="terms-and-conditions.html">
+        <span class="badge">Terms</span>
+        <h2>Terms &amp; Conditions</h2>
+        <p>Offline recovery rules, local backups, exports, acceptable use, and Google Play Pro subscriptions.</p>
+      </a>
+    </div>
+
+    <button class="toggle" id="themeToggle" type="button">Switch to Light Theme</button>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById("themeToggle");
+      const root = document.documentElement;
+      const saved = localStorage.getItem("passlockr_legal_theme");
+      const initial = saved === "light" ? "light" : "dark";
+      root.setAttribute("data-theme", initial);
+      btn.textContent = initial === "dark" ? "Switch to Light Theme" : "Switch to Dark Theme";
+      btn.addEventListener("click", function () {
+        const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        localStorage.setItem("passlockr_legal_theme", next);
+        btn.textContent = next === "dark" ? "Switch to Light Theme" : "Switch to Dark Theme";
+      });
+    })();
+  </script>
+</body>
+</html>
