@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wordly — Account Deletion</title>
+  <style>
+    :root { --bg: #f7f8fc; --card: #ffffff; --text: #111827; --muted: #4b5563; --primary: #2563eb; --danger: #dc2626; --border: #e5e7eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 820px; margin: 36px auto; padding: 0 20px; }
+    .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .nav a { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); background: #fff; color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .nav a.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px; }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .updated { font-size: 14px; color: var(--muted); margin: 0 0 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 17px; margin: 22px 0 6px; color: var(--text); }
+    p { margin: 0; color: var(--muted); }
+    .cta-box { margin-top: 24px; padding: 18px; border-radius: 14px; border: 1px solid #fecaca; background: #fef2f2; }
+    .cta-box h3 { margin: 0 0 6px; color: var(--danger); font-size: 16px; }
+    .btn { display: inline-block; margin-top: 10px; padding: 10px 16px; border-radius: 10px; background: var(--danger); color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+      <a class="active" href="account-deletion.html">Account Deletion</a>
+    </nav>
+    <main class="card">
+      <h1>Wordly Account Deletion</h1>
+      <p class="updated">Last Updated: January 2, 2027 &bull; Package: com.wordly</p>
+
+      <h2>1. Overview</h2>
+      <p>Wordly (com.wordly) uses Google Sign-In with Firebase Authentication solely to manage your user profile and Free/Pro subscription status. You can permanently delete your Wordly account and profile data directly inside the app or by sending a deletion request.</p>
+
+      <h2>2. Option A: Delete Directly Inside the Wordly App</h2>
+      <p>Open Wordly &rarr; Settings &rarr; Account Deletion (under Support &amp; Legal), confirm you are signed in with the Google account you want to remove, tap "Delete My Account", and confirm. If your login session is old, Google may ask you to sign out and sign in once again to verify your identity before deletion.</p>
+
+      <h2>3. Option B: Request Deletion Without the App</h2>
+      <p>If you have already uninstalled Wordly or cannot open the app, email santoshkumar.khalse@gmail.com from the Google email address linked to your Wordly account with the subject "Wordly Account Deletion Request". Verified requests are completed within 7 business days.</p>
+
+      <h2>4. Data Permanently Deleted</h2>
+      <p>When your account is deleted, Wordly permanently removes: (a) your Firebase Authentication user account, (b) your Cloud Firestore user profile document (display name, email address, photo URL, and timestamps), and (c) optionally any locally cached Google Drive, Dropbox, or BYOK AI credentials on your device.</p>
+
+      <h2>5. Data Retained for Billing &amp; Legal Compliance</h2>
+      <p>If you purchased a Wordly Pro plan via Google Play, minimal Play Billing transaction metadata (order ID, product ID, purchase token, and entitlement status) may be retained as required for Google Play purchase audit verification, fraud prevention, and tax compliance. Deleting your Wordly account does not automatically cancel a recurring Google Play subscription — cancel recurring renewals in Google Play Store &rarr; Payments &amp; subscriptions.</p>
+
+      <h2>6. Local On-Device Documents</h2>
+      <p>Local .docx documents, templates, and backups stored privately on your Android device (or in your personal Google Drive / Dropbox) remain under your control. Uninstall Wordly to erase all local app files, or delete them directly inside the app or your cloud drive.</p>
+
+      <div class="cta-box">
+        <h3>Submit Deletion Request by Email</h3>
+        <p>Need us to delete your Wordly account without reinstalling the app? Send a verified request from your signed-in Google email address.</p>
+        <a class="btn" href="mailto:santoshkumar.khalse@gmail.com?subject=Wordly%20Account%20Deletion%20Request&body=Please%20permanently%20delete%20my%20Wordly%20(com.wordly)%20account%20and%20associated%20profile%20data%20for%20this%20email%20address.">Request Account Deletion via Email</a>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
