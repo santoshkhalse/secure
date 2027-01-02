@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wordly — Privacy Policy</title>
+  <style>
+    :root { --bg: #f7f8fc; --card: #ffffff; --text: #111827; --muted: #4b5563; --primary: #2563eb; --border: #e5e7eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 820px; margin: 36px auto; padding: 0 20px; }
+    .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .nav a { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); background: #fff; color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .nav a.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 28px; }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .updated { font-size: 14px; color: var(--muted); margin: 0 0 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 17px; margin: 22px 0 6px; color: var(--text); }
+    p { margin: 0; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="active" href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+      <a href="account-deletion.html">Account Deletion</a>
+    </nav>
+    <main class="card">
+      <h1>Wordly Privacy Policy</h1>
+      <p class="updated">Last Updated: January 2, 2027 &bull; Package: com.wordly</p>
+
+      <h2>1. 100% Offline-First Local Storage</h2>
+      <p>All .docx and rich-text documents, templates, folders, digital signatures, Quick Parts, and Auto-Recovery Vault snapshots remain strictly on your device inside Wordly's private SQLite database without automatic cloud uploads unless you explicitly connect a cloud storage provider and run sync.</p>
+
+      <h2>2. Google Sign-In, Firebase Account &amp; Subscription Sync</h2>
+      <p>When you choose to sign in with Google in Wordly (com.wordly), we use Firebase Authentication and Google Sign-In (Credential Manager) to retrieve your basic profile information (Firebase UID, email address, display name, and profile photo URL) and sync your Free or Pro subscription status in Cloud Firestore. You can continue using Wordly's offline document editor without signing in.</p>
+
+      <h2>3. Encrypted BYOK AI Keys &amp; AI Processing</h2>
+      <p>Your personal Bring Your Own Key (BYOK) AI API keys (Gemini, OpenAI-compatible, or Claude) are stored locally using hardware-backed encrypted preferences (AES-256-GCM MasterKey when supported by the Android keystore) and transmitted exclusively over HTTPS directly from your device to your selected provider only when you tap an AI action.</p>
+
+      <h2>4. Camera, Microphone, Biometrics &amp; File Access</h2>
+      <p>Camera access is used solely for on-device offline OCR document scanning. Microphone access is used strictly when you activate Voice Typing. Biometric App Lock uses Android's built-in BiometricPrompt and your phone's own screen lock; Wordly never reads, collects, or stores your biometric templates or PIN/pattern. Image insertion uses the zero-permission Android Photo Picker, and opening files uses the system file picker.</p>
+
+      <h2>5. Optional Google Drive &amp; Dropbox Cloud Sync</h2>
+      <p>Optional document backups run only when you explicitly connect your personal Google Drive (limited drive.file scope for Wordly-created backups) or Dropbox account. OAuth tokens are encrypted locally on your device, used solely for syncing your backups, and can be disconnected anytime in Cloud Sync settings.</p>
+
+      <h2>6. Google Play Billing &amp; Payments</h2>
+      <p>Paid plans (Yearly Pro subscription and Lifetime Pro one-time purchase) are processed securely by Google Play Billing. Wordly never collects or stores your credit/debit card or bank details; we only store your Google Play product ID, order ID, purchase token, and entitlement status to activate and sync Pro access.</p>
+
+      <h2>7. Data Control, Account Deletion &amp; Contact</h2>
+      <p>Wordly does not sell personal document content or inject trackers into your exported documents. You can delete local files inside the app, disconnect cloud storage, or permanently delete your Wordly account from Settings &rarr; Account Deletion or via our online Account Deletion page. For privacy requests, contact santoshkumar.khalse@gmail.com.</p>
+    </main>
+  </div>
+</body>
+</html>
